@@ -26,13 +26,13 @@ source = ColumnDataSource(data={
 })
 
 
-output_file("os_market_share_.html")
+output_file("os_desktop_usage.html")
 
 
 p = figure(
-    title="Desktop OS market share comparison (2016-2025)",
+    title="Desktop OS usage percentage comparison(2016-2025)",
     x_axis_label="Year",
-    y_axis_label="Market share (%)",
+    y_axis_label="Usage percentage (%)",
     width=800,
     height=450
 )
